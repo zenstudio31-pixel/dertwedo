@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0f1d" />
+  <meta name="description" content="Veltox — сервисы для Minecraft, VPN и Coding." />
+  <link rel="icon" href="/img/veltox.png" sizes="any">
+
+  <title>Veltox — Minecraft • VPN • Coding</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-currency="rub">
+  <div id="top" class="top-anchor" aria-hidden="true"></div>
+
+  <div class="bg-effects" aria-hidden="true">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+    <div class="gridlines"></div>
+    <div class="noise"></div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Veltox">
+        <span class="logo__mark">◈</span>
+        <span class="logo__text">Veltox</span>
+        <span class="logo__tag">Minecraft • VPN • Coding</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#features">Преимущества</a>
+        <a href="#tariffs">Тарифы</a>
+        <a href="#faq">FAQ</a>
+        <a href="tos/">TOS</a>
+        <a href="privacy/">Privacy</a>
+        <a href="https://dsc.gg/veltox" target="_blank" rel="noopener">Discord</a>
+        <a class="nav__cta" href="https://my.veltox.xyz" target="_blank" rel="noopener">Панель</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__left reveal">
+          <div class="kicker">
+            <span class="pill">⚡ Быстрый старт</span>
+            <span class="pill">🛡️ Удобная панель</span>
+            <span class="pill">🌍 EU локации</span>
+          </div>
+
+          <h1 class="hero__title">
+            Хостинг нового уровня от
+            <span class="gradient-text">Veltox</span>
+            для <span class="gradient-text">Minecraft</span>,
+            <span class="gradient-text">VPN</span> и
+            <span class="gradient-text">Coding</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Запускай серверы и проекты быстро: игровые миры, VPN-доступ и окружения для разработки.
+            Красивый интерфейс, понятные тарифы и удобная панель.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#tariffs">Смотреть тарифы</a>
+            <a class="btn btn--ghost" href="https://my.veltox.xyz" target="_blank" rel="noopener">Перейти в панель</a>
+          </div>
+
+          <div class="mini-stats">
+            <div class="mini-stats__item">
+              <div class="mini-stats__icon">🚀</div>
+              <div class="mini-stats__text">
+                <b>Моментальный запуск</b>
+                <span>готовые пресеты</span>
+              </div>
+            </div>
+            <div class="mini-stats__item">
+              <div class="mini-stats__icon">💾</div>
+              <div class="mini-stats__text">
+                <b>SSD / NVMe</b>
+                <span>быстрые диски</span>
+              </div>
+            </div>
+            <div class="mini-stats__item">
+              <div class="mini-stats__icon">🔧</div>
+              <div class="mini-stats__text">
+                <b>Для проектов</b>
+                <span>dev и прод</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__right reveal">
+          <div class="glass-card terminal">
+            <div class="terminal__top">
+              <span class="dot dot--r"></span>
+              <span class="dot dot--y"></span>
+              <span class="dot dot--g"></span>
+              <span class="terminal__title">deploy.sh</span>
+            </div>
+            <pre class="terminal__body"><code><span class="t-muted">$</span> choose product: <span class="t-accent">Minecraft</span>
+<span class="t-muted">$</span> choose plan: <span class="t-accent">Launch</span>
+<span class="t-muted">$</span> region: <span class="t-accent">Germany</span>
+<span class="t-muted">$</span> status: <span class="t-ok">ready ✓</span>
+
+<span class="t-muted">#</span> подключение в пару кликов — всё под контролем
+</code></pre>
+
+            <div class="terminal__bottom">
+              <a class="btn btn--small btn--ghost" href="#tariffs">Тарифы</a>
+              <a class="btn btn--small btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Панель</a>
+            </div>
+          </div>
+
+          <div class="floating-badges" aria-hidden="true">
+            <div class="float-badge">🟢 Free</div>
+            <div class="float-badge">🔥 Boost HL</div>
+            <div class="float-badge">DE-VPN</div>
+            <div class="float-badge">Python</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Преимущества</h2>
+          <p class="muted">Защита, скорость и удобство — для Minecraft, VPN и Coding.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">🛡️</div>
+            <h3>DDoS-защита L4</h3>
+            <p>Фильтрация трафика на L4 помогает отражать атаки и сохранять доступность сервиса.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">🚀</div>
+            <h3>Высокая производительность</h3>
+            <p>Современное железо + оптимизация — стабильная работа без лагов и просадок.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">⚡</div>
+            <h3>Мгновенная активация</h3>
+            <p>Тариф активируется сразу после оплаты — без ожидания и ручной выдачи.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">🧭</div>
+            <h3>Панель Veltox</h3>
+            <p>Управляй сервисом в пару кликов: настройки и контроль. <a class="link mono" href="https://my.veltox.xyz" target="_blank" rel="noopener">my.veltox.xyz</a></p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">📱</div>
+            <h3>Быстрые загрузки</h3>
+            <p>SSD/NVMe ускоряют загрузку модов, плагинов, миров и файлов проекта.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">💬</div>
+            <h3>Поддержка 24/7</h3>
+            <p>Всегда на связи в Discord: <a class="link mono" href="https://dsc.gg/veltox" target="_blank" rel="noopener">dsc.gg/veltox</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tariffs" class="section section--tight">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <h2>Тарифы</h2>
+            <p class="muted">Выбери категорию: Minecraft, VPN или Coding.</p>
+          </div>
+
+          <div class="controls">
+            <div class="segmented" aria-label="Переключение валюты">
+              <button class="segmented__btn is-active" type="button" data-currency="rub">₽</button>
+              <button class="segmented__btn" type="button" data-currency="usd">$</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Категории тарифов">
+          <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-minecraft" id="tab-minecraft" data-tab="minecraft">
+            🎮 Minecraft
+          </button>
+          <!-- data-tab="vds" оставлено специально, чтобы не сломать app.js -->
+          <button class="tab" role="tab" aria-selected="false" aria-controls="panel-vds" id="tab-vds" data-tab="vds">
+            🛡️ VPN
+          </button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="panel-coding" id="tab-coding" data-tab="coding">
+            👨‍💻 Coding
+          </button>
+        </div>
+
+        <!-- Minecraft -->
+        <div class="tab-panel is-active" role="tabpanel" id="panel-minecraft" aria-labelledby="tab-minecraft" data-panel="minecraft">
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">🟢 Free</h3>
+                  <span class="tag">Netherlands</span>
+                </div>
+
+                <div class="price" data-rub="0" data-usd="0">
+                  <span class="price__rub">0₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">0$</span>
+                </div>
+
+                <p class="muted tiny">Minecraft тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>100 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>2 GB</b></li>
+                <li><span>💾 SSD</span><b>5 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>1</b></li>
+                <li><span>🔌 Порты</span><b>1</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">🔵 Delta</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="98" data-usd="1.25">
+                  <span class="price__rub">98₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">1.25$</span>
+                </div>
+
+                <p class="muted tiny">Minecraft тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>150 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>2 GB</b></li>
+                <li><span>💾 SSD</span><b>10 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>1</b></li>
+                <li><span>🔌 Порты</span><b>1</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">🌧 Rain</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="138" data-usd="1.75">
+                  <span class="price__rub">138₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">1.75$</span>
+                </div>
+
+                <p class="muted tiny">Minecraft тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>200 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>3 GB</b></li>
+                <li><span>💾 SSD</span><b>20 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>2</b></li>
+                <li><span>🔌 Порты</span><b>2</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">🚀 Launch</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="196" data-usd="2.50">
+                  <span class="price__rub">196₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">2.50$</span>
+                </div>
+
+                <p class="muted tiny">Minecraft тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>350 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>5 GB</b></li>
+                <li><span>💾 SSD</span><b>45 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>4</b></li>
+                <li><span>🔌 Порты</span><b>4</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">🥊 Punch</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="255" data-usd="3.25">
+                  <span class="price__rub">255₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">3.25$</span>
+                </div>
+
+                <p class="muted tiny">Minecraft тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>400 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>7 GB</b></li>
+                <li><span>💾 SSD</span><b>50 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>6</b></li>
+                <li><span>🔌 Порты</span><b>6</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">⚡ Boost ML</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="391" data-usd="4.25">
+                  <span class="price__rub">391₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">4.25$</span>
+                </div>
+
+                <p class="muted tiny">Minecraft тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>400 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>12 GB</b></li>
+                <li><span>💾 SSD</span><b>80 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>10</b></li>
+                <li><span>🔌 Порты</span><b>10</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card price-card--featured reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">🔥 Boost HL</h3>
+                  <span class="tag tag--hot">Germany</span>
+                </div>
+
+                <div class="price" data-rub="494" data-usd="6.30">
+                  <span class="price__rub">494₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">6.30$</span>
+                </div>
+
+                <p class="muted tiny">Максимум ресурсов</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>600 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>16 GB</b></li>
+                <li><span>💾 SSD</span><b>100 GB</b></li>
+                <li><span>📦 Бэкапы</span><b>15</b></li>
+                <li><span>🔌 Порты</span><b>15</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+          </div>
+
+          <p class="muted tiny footnote">
+            *Цены указаны как в твоём списке: ₽ и $ одновременно. Переключатель сверху выделяет “главную” валюту.
+          </p>
+        </div>
+
+        <!-- VPN (раньше VDS) -->
+        <div class="tab-panel" role="tabpanel" id="panel-vds" aria-labelledby="tab-vds" data-panel="vds">
+          <div class="pricing-grid">
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">VPN-1</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="39" data-usd="0.50">
+                  <span class="price__rub">39₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">0.50$</span>
+                </div>
+
+                <p class="muted tiny">VPN на 1 месяц</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>📆 Срок</span><b>1 месяц</b></li>
+                <li><span>⚡ Сеть</span><b>до 1 Gbit/s</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">VPN-2</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="78" data-usd="0.99">
+                  <span class="price__rub">78₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">0.99$</span>
+                </div>
+
+                <p class="muted tiny">VPN на 2 месяца</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>📆 Срок</span><b>2 месяца</b></li>
+                <li><span>⚡ Сеть</span><b>до 1 Gbit/s</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">VPN-3</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="117" data-usd="1.49">
+                  <span class="price__rub">117₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">1.49$</span>
+                </div>
+
+                <p class="muted tiny">VPN на 3 месяца</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>📆 Срок</span><b>3 месяца</b></li>
+                <li><span>⚡ Сеть</span><b>до 1 Gbit/s</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">VPN-4</h3>
+                  <span class="tag">Germany</span>
+                </div>
+
+                <div class="price" data-rub="205" data-usd="2.62">
+                  <span class="price__rub">205₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">2.62$</span>
+                </div>
+
+                <p class="muted tiny">VPN на 5 месяца</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>📆 Срок</span><b>5 месяца</b></li>
+                <li><span>⚡ Сеть</span><b>до 1 Gbit/s</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card price-card--featured reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">VPN-5</h3>
+                  <span class="tag tag--hot">Germany</span>
+                </div>
+
+                <div class="price" data-rub="300" data-usd="3.83">
+                  <span class="price__rub">305₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">3.83$</span>
+                </div>
+
+                <p class="muted tiny">VPN на 5 месяц</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>📆 Срок</span><b>5 месяц</b></li>
+                <li><span>⚡ Сеть</span><b>до 1 Gbit/s</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+          </div>
+
+          <p class="muted tiny footnote">
+            *VPN считается по базе 39₽ за месяц: 39₽ × срок (месяцев).
+          </p>
+        </div>
+
+        <!-- Coding -->
+        <div class="tab-panel" role="tabpanel" id="panel-coding" aria-labelledby="tab-coding" data-panel="coding">
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">Coding-1</h3>
+                  <span class="tag">Dev</span>
+                </div>
+
+                <div class="price" data-rub="50" data-usd="0.64">
+                  <span class="price__rub">50₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">0.64$</span>
+                </div>
+
+                <p class="muted tiny">Coding тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>10 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>512 MB</b></li>
+                <li><span>💾 SSD</span><b>2 GB</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">Coding-2</h3>
+                  <span class="tag">Python - maximum</span>
+                </div>
+
+                <div class="price" data-rub="100" data-usd="1.27">
+                  <span class="price__rub">100₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">1.27$</span>
+                </div>
+
+                <p class="muted tiny">Coding тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>50 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>1 GB</b></li>
+                <li><span>💾 SSD</span><b>4 GB</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+
+            <article class="price-card reveal">
+              <header class="price-card__head">
+                <div class="price-card__title-row">
+                  <h3 class="price-card__title">Coding-3</h3>
+                  <span class="tag">Power</span>
+                </div>
+
+                <div class="price" data-rub="200" data-usd="2.55">
+                  <span class="price__rub">200₽</span>
+                  <span class="price__sep">/</span>
+                  <span class="price__usd">2.55$</span>
+                </div>
+
+                <p class="muted tiny">Coding тариф</p>
+              </header>
+
+              <ul class="spec-list">
+                <li><span>🧠 CPU</span><b>200 vCPU</b></li>
+                <li><span>🧮 RAM</span><b>5 GB</b></li>
+                <li><span>💾 SSD</span><b>10 GB</b></li>
+              </ul>
+
+              <footer class="price-card__foot">
+                <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Оформить</a>
+                <a class="btn btn--ghost" href="#faq">FAQ</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>FAQ</h2>
+          <p class="muted">Частые вопросы</p>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item reveal">
+            <summary>Как оформить заказ?</summary>
+            <p>Нажми “Оформить” → тебя перекинет в панель <a class="link mono" href="https://my.veltox.xyz" target="_blank" rel="noopener">my.veltox.xyz</a>, там всё оформляется.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Где поддержка?</summary>
+            <p>Discord: <a class="link mono" href="https://dsc.gg/veltox" target="_blank" rel="noopener">dsc.gg/veltox</a></p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Можно ли сменить тариф?</summary>
+            <p>Да, обычно можно повысить/понизить тариф — сделай это через панель или напиши в поддержку.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>₽ и $ — почему сразу две цены?</summary>
+            <p>Это отображение из твоего списка: обе цены видны, а переключатель сверху делает одну валюту “главной”.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-card__left">
+            <h2>Контакты Veltox</h2>
+            <p class="muted">
+              <b>Панель:</b> <a class="link mono" href="https://my.veltox.xyz" target="_blank" rel="noopener">my.veltox.xyz</a>
+              <br><b>Discord:</b> <a class="link mono" href="https://dsc.gg/veltox" target="_blank" rel="noopener">dsc.gg/veltox</a>
+            </p>
+
+            <div class="cta-card__actions">
+              <a class="btn btn--primary" href="https://my.veltox.xyz" target="_blank" rel="noopener">Перейти в панель</a>
+              <a class="btn btn--ghost" href="#tariffs">К тарифам</a>
+            </div>
+          </div>
+
+          <div class="cta-card__right">
+            <div class="glass-card mini-panel">
+              <h3>Быстрые ссылки</h3>
+              <div class="mini-links">
+                <a href="#tariffs">Тарифы</a>
+                <a href="#features">Преимущества</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://dsc.gg/veltox" target="_blank" rel="noopener">Discord</a>
+                <a href="https://my.veltox.xyz" target="_blank" rel="noopener">Панель</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="footer__brand">
+          <span class="logo__mark">◈</span>
+          <span><b>Veltox</b> — витрина тарифов</span>
+        </div>
+        <p class="muted tiny">© <span id="year"></span> Veltox.</p>
+      </div>
+
+      <div class="footer__right">
+        <a class="footer__link" href="#top">Наверх ↑</a>
+        <a class="footer__link" href="#tariffs">Тарифы</a>
+        <a class="footer__link" href="https://dsc.gg/veltox" target="_blank" rel="noopener">Discord</a>
+        <a class="footer__link" href="https://my.veltox.xyz" target="_blank" rel="noopener">Панель</a>
+        <a class="footer__link" href="tos/">TOS</a>
+        <a class="footer__link" href="privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
